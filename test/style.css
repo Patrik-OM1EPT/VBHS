@@ -1,0 +1,28 @@
+.farebne {
+    max-width: 45rem;
+    background: linear-gradient(
+        to right,
+        #ff0000,
+        #ff8c00,
+        #f6ff00,
+        #2bff00,
+        #00eaff,
+        #2600ff,
+        #ff0000
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow 4s linear infinite;
+}
+
+@keyframes rainbow {
+    to {
+        background-position: 200% center;
+    }
+}
+
+.divik {
+    background: #000000;
+}
